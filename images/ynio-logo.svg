@@ -1,0 +1,46 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect x="10" y="10" width="180" height="180" rx="20" fill="#06B6D4" />
+  <rect x="15" y="15" width="170" height="170" rx="15" fill="#14B8A6" />
+  
+  <!-- Healthcare Cross -->
+  <g transform="translate(100, 70)">
+    <rect x="-12" y="-30" width="24" height="60" rx="4" fill="#F8FAFC" />
+    <rect x="-30" y="-12" width="60" height="24" rx="4" fill="#F8FAFC" />
+  </g>
+  
+  <!-- Nurse Figure -->
+  <g transform="translate(100, 120)">
+    <!-- Head -->
+    <circle cx="0" cy="-25" r="15" fill="#FCD34D" />
+    <!-- Body -->
+    <rect x="-12" y="-10" width="24" height="40" rx="8" fill="#FECACA" />
+    <!-- Skirt -->
+    <path d="M-12,30 Q0,45 12,30 Q10,50 -10,50 Q-12,45 -12,30 Z" fill="#FCA5A5" />
+    <!-- Arms -->
+    <rect x="-25" y="-5" width="13" height="6" rx="3" fill="#FCD34D" />
+    <rect x="12" y="-5" width="13" height="6" rx="3" fill="#FCD34D" />
+    <!-- Nurse Cap -->
+    <path d="M-10,-35 Q0,-45 10,-35 Q10,-30 0,-25 Q-10,-30 -10,-35 Z" fill="#F8FAFC" />
+  </g>
+  
+  <!-- Communication Elements -->
+  <g transform="translate(50, 160)">
+    <circle cx="0" cy="0" r="12" fill="#E0F2FE" />
+    <path d="M-8,-3 Q0,-8 8,-3 Q8,5 0,0 Q-8,5 -8,-3 Z" fill="#7DD3FC" />
+  </g>
+  
+  <g transform="translate(150, 160)">
+    <circle cx="0" cy="0" r="12" fill="#E0F2FE" />
+    <path d="M-8,-3 Q0,2 8,-3 L 0,8 Z" fill="#7DD3FC" />
+  </g>
+  
+  <!-- Connection Lines -->
+  <line x1="50" y1="160" x2="150" y2="160" stroke="#E0F2FE" stroke-width="2" stroke-dasharray="3,3" />
+  
+  <!-- Text -->
+  <text x="100" y="155" font-family="Arial, sans-serif" font-size="16" font-weight="bold" 
+        text-anchor="middle" fill="white">YNIO</text>
+  <text x="100" y="175" font-family="Arial, sans-serif" font-size="12" 
+        text-anchor="middle" fill="#E0F9F9">Your Nurse Is On</text>
+</svg>
